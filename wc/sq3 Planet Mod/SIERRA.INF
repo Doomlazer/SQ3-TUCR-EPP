@@ -1,0 +1,40 @@
+[Ident]
+Title=Space Quest III
+ShortTitle=SQ3
+
+[Setup]
+SetupSize=0
+InstallType=UninstallOnly
+
+[Requirements]
+Colors=256
+VideoSpeed=400
+MemKB=1024
+SwapFile=0
+Wave=0
+MIDI=0
+CPU=286
+PhysicalMem=1024
+WinVer=310
+ScreenWidth=320
+ScreenHeight=200
+Joystick=1
+Printer=0
+CDRom=1
+
+[Files]
+dummy,1,NOARCHIVE,0
+
+[Script]
+;This is a dummy inf file for uninstall use only
+DIALOG RUNOTHER
+FLAG1 ADDPROGMANGROUP GROUPTITLE
+FLAG1 ADDPROGMANITEM /D *SIERRADIR\SQ3\SQ3.PIF, SQ3TITLE, *SIERRADIR\SQ3\SQ3.ICO
+END
+
+[Dialogs]
+BEGIN 0, RUNOTHER
+ARCADESTITLE
+1, RUNCOLLECTIONTEXT
+10, OK
+END
