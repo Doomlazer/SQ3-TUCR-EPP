@@ -219,6 +219,12 @@
 	)
 	
 	(method (doit)
+		(if (ego script?)
+			; dont block ego when handsoff might be used
+			(client ignoreActors: TRUE)
+		else
+			(client ignoreActors: (if (== petView 311) TRUE else FALSE))
+		)
 		(if (== petView 310) ;comlete jump
 			(if
 				(and
