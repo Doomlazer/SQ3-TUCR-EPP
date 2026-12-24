@@ -289,14 +289,14 @@
 			)
 			((== petMode 4) ;wander
 				(if (== (Random 0 5000) 10)
-					(== petMode 1) ;pet got board of wandering
+					(= petMode 1) ;pet got board of wandering
 				)
 				(if (== wT 0)
 					(client
 						;setStep: (Random 1 4)
 						setMotion: Wander 50
 					)
-					(++ wT)
+					(= wT 1)
 				)
 			)
 			((== petMode 5) ;off
